@@ -1,4 +1,4 @@
-FROM debian:unstable-slim@sha256:0616b6687a2b155010c25f9019d2e87461bed2b19b2733ca079b4700a2513949
+FROM debian:unstable-slim@sha256:e36932e0efbd79ea60d538836e06a84a5e1d96d9b1a6d0e6d1040ea1dfa501f7
 ARG SECURITY_UPDATE_DATE=2026-11-26
 
 RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
