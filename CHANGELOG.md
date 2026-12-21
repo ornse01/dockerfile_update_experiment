@@ -5,6 +5,8 @@ All notable changes to this project will be documented in this file.
 - [2026-07-12] fix package upgrade
 
 <!-- CHANGELOG_PLACEHOLDER -->
+- [2026-12-21] Updated unstable/Dockerfile (debian:unstable-slim) to @sha256:bfa72ea23abe7a4b3cff4b8bd23e73eada99b22113b39d39b3b10f68620eccb5
+- [2026-12-21] Updated stable/Dockerfile (debian:stable-slim) to @sha256:09afc6087a444deec19abd798c3329eb75ced50e45e37455e4fe638ef4bc84db
 - [2026-12-17] Rebuilt unstable/Dockerfile for security updates (due to Trivy vulnerability detection)
 - [2026-12-17] Rebuilt stable/Dockerfile for security updates (due to Trivy vulnerability detection)
 - [2026-12-09] Rebuilt unstable/Dockerfile for security updates (due to Trivy vulnerability detection)
